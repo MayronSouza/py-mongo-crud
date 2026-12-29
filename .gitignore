@@ -37,3 +37,4 @@ htmlcov/
 # Local MongoDB dumps / data (se criar pastas locais fora de volume Docker)
 dump/
 mongo-data/
+docker-compose.yml
